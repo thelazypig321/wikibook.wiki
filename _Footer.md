@@ -1,1 +1,2 @@
-[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
+**联系我<thelazypig123@yahoo.com>**     ![66](https://github.com/thelazypig321/wikibook/raw/main/foot.jpeg)
+
