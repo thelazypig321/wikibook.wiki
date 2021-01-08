@@ -4,6 +4,6 @@
 
 ![666](https://tse2-mm.cn.bing.net/th/id/OIP.SateN4DPtq4hi9T25nc0rwAAAA?pid=Api&rs=1)
 
-## IT 知识
+## 一、IT 知识
 
 * [di](https://github.com/thelazypig321/wikibook/wiki/d1)
