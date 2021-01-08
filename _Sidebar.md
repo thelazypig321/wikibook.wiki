@@ -1,5 +1,5 @@
 ## IT知识
-* [d1](https://github.com/thelazypig321/wikibook/wiki/d1)
+* [ocr在线识别网站](https://github.com/thelazypig321/wikibook/wiki/ocrchinesewebsite)
 * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
