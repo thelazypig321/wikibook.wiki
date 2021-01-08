@@ -6,4 +6,4 @@
 
 ## 一、IT 知识
 
-* [di](https://github.com/thelazypig321/wikibook/wiki/d1)
+* **[ocr在线识别网站](https://github.com/thelazypig321/wikibook/wiki/ocrchinesewebsite)**
