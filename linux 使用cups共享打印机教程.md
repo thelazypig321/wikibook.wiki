@@ -1,0 +1,1 @@
+[linux主机安装cups配置打印机局域网内共享](https://www.jianshu.com/p/a1c4fc6d9ce8)
