@@ -1,0 +1,1 @@
+[微信linux客户端安装指南](https://ubuntuhandbook.org/index.php/2021/02/install-deepin-wechat-qq-ubuntu-20-04/)
