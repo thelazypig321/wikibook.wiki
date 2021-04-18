@@ -4,6 +4,7 @@
 * [xp密钥](https://github.com/thelazypig321/wikibook/wiki/xp-%E5%AF%86%E9%92%A5)
 * [github打不开的解决方案](https://github.com/thelazypig321/wikibook/wiki/github%E6%89%93%E4%B8%8D%E5%BC%80%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 * [llinux版微信安装指南](https://github.com/thelazypig321/wikibook/wiki/linux_wechat)
+* [github打不开的解决方案2](https://github.com/thelazypig321/wikibook/wiki/github%E6%89%93%E4%B8%8D%E5%BC%80%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%882)
 
 ## Migration Guide
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
