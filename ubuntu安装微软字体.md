@@ -1,0 +1,1 @@
+[ubuntu安装微软字体](https://www.jb51.net/article/184256.htm)
